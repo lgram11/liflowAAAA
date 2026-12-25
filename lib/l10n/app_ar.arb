@@ -1,0 +1,1 @@
+{"@@locale":"ar","today":"اليوم","tasks":"المهام","morning":"صباح الخير","evening":"مساء الخير","progress":"المهام المنجزة: {done} من {total}","@progress":{"placeholders":{"done":{"type":"int"},"total":{"type":"int"}}},"empty":"لا توجد مهام بعد. أضف أول مهمة.","add":"إضافة مهمة","title":"العنوان","cancel":"إلغاء","delete":"حذف","error":"تعذر تحميل المهام. أعد تشغيل التطبيق."}
